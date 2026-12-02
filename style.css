@@ -163,3 +163,10 @@ a {
     color: #cccccc;
     text-decoration: none;
 }
+
+.centered-img {
+      display: block;
+      margin: 0 auto;
+      max-width: 350px;
+      height: auto;
+    }
