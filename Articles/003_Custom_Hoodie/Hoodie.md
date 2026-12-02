@@ -4,14 +4,9 @@ Article written by Eduard Wagener
 # Summary
 In the Stormlight Archive by Brandon Sanderson there are 10 distinct orders that are working together to stop the current war and as a fan of the book series I wanted to make myself a hoodie with the emblems of these 10 orders.<br>
 I used the plotter at my local makerspace to cut some textile adhesive paper into the shape, then I removed all of the negative adhesive and finally I adhered it to a black hoodie I owned with the heat press.
-<figure>
-	<img src="https://edwasa.github.io/Articles/003_Custom_Hoodie/Media/back01.jpeg">
-	<figcaption>Back design</figcaption>
-</figure>
-<figure>
-	<img src="https://edwasa.github.io/Articles/003_Custom_Hoodie/Media/front01.jpeg">
-	<figcaption>Front design</figcaption>
-</figure>
+
+<img src="https://edwasa.github.io/Articles/003_Custom_Hoodie/Media/back01.jpeg">
+<img src="https://edwasa.github.io/Articles/003_Custom_Hoodie/Media/front01.jpeg">
 
 # Improvements
 - If I would do this process again I would definitely avoid having such an intricate design with many thin lines. These made the process of removing the negative be very finicky and take a lot longer than expected.

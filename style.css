@@ -166,13 +166,7 @@ a {
 
 .centered-img {
       display: block;
-      margin: 0auto;
+      margin: auto;
       max-width: 350px;
       height: auto;
     }
-
-figure img {
-    display: block;
-    max-width: 100%; /* caps image at the 350px figure width */
-    height: auto;    /* preserves aspect ratio */
-  }
