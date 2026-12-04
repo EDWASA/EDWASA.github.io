@@ -20,7 +20,7 @@ The temple is attached to the frame by what I call the Taco, this is a "C" shape
 
 As mentioned above once I had finished modeling the first half of the frame I could make a mirror copy of it and fuse them at the bridge.
 
-<img src="https://edwasa.github.io/Articles/004_Glasses/Media/Frmae_CAD.png" class="centered-img" style="max-width: 350px">
+<img src="https://edwasa.github.io/Articles/004_Glasses/Media/Frame_CAD.png" class="centered-img" style="max-width: 350px">
 
 The temple is a simple recreation of the existing temples. For this a picture was not needed since it is simple enough. i did take car of tapering the edges to avoid sharp corners resting on the face when in use.<br>
 Ideally the temple should be printed flat to reduce both print times and increase accuracy. But due to my choice of attachment method this would lead to a weak joint that would break along the print layers. Thus I had to print it vertically.<br>
@@ -33,3 +33,5 @@ Assembly was very simple, the temples are attached with M2 screws at the taco sl
 # Improvements
 
 This project has made me appreciate the amount of R&D that goes into making the geometry of glasses as comfortable as possible. This was supposed to be a temporary solution and thus getting a working prototype as soon as possible was of great importance. Would I design a permanent solution I would take more care when modeling the nose bridge and temples. Although if printed in PLA the temples are easy to adjust with heat.
+
+<img src="https://edwasa.github.io/Articles/004_Glasses/Media/Cover02.jpg" class="centered-img" style="max-width: 350px">
